@@ -11,3 +11,8 @@ a very abstract level.
 ## Workflow
 The starting point of this project is to use DSLs, which were origianlly derived from a specific 
 Metamodel.
+<p align="center">
+    <img src="https://raw.githubusercontent.com/wiki/rrcomtech/VisualisingLanguageServer/Model-Levels_abstract.png" 
+        width="70%"
+    />
+</p>
