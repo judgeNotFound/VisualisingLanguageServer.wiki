@@ -1,4 +1,4 @@
-- [Home](./Home.md)
-- [Dependencies](./Dependencies.md)
-- [Usage](./Usage.md)
-- [References](./References.md)
+- [Home](./Home)
+- [Dependencies](./Dependencies)
+- [Usage](./Usage)
+- [References](./References)
