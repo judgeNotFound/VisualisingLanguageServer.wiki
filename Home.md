@@ -20,4 +20,5 @@ M1: "DSL" level (so a  specific language) <br />
 M0: The document which is created by using a language. <br />
 
 The DSLs are not derived in this project! This is addressed in the original [Custom-MADE language server repository](https://github.com/schubmat/Custom-MADE-DSLs).
-This repository only shows the resulting language server of a DSL.
+This repository only shows the resulting language server of a DSL. <br />
+The DSL within this project is only an example language which could be derived from the metamodel.
