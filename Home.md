@@ -9,10 +9,15 @@ but also graphics. This can be a cumbersome task, but using this method, it can 
 a very abstract level.
 
 ## Workflow
-The starting point of this project is to use DSLs, which were origianlly derived from a specific 
-Metamodel.
-<p align="center">
-    <img src="https://raw.githubusercontent.com/wiki/rrcomtech/VisualisingLanguageServer/Model-Levels_3.svg" 
-        width="70%"
-    />
-</p>
+The workflow builds around documenting decisions. To do this, DSLs are derived, which fit the 
+purpose of the user. To be more specific, there is a metamodel, from which DSLs are derived. 
+This concept it shown below.
+
+![Model Level](./Model-Levels_3.svg)
+
+M2: Metamodel level <br />
+M1: "DSL" level (so a  specific language) <br />
+M0: The document which is created by using a language. <br />
+
+The DSLs are not derived in this project! This is addressed in the original [Custom-MADE language server repository](https://github.com/schubmat/Custom-MADE-DSLs).
+This repository only shows the resulting language server of a DSL.
