@@ -1,6 +1,6 @@
 This project is a part of the Open-Source Project Custom-MADE (see [here](https://github.com/schubmat/Custom-MADE)).
 
-It is the implementation of a Bachelor thesis (see [References](./References.md)) at _BTU Cottbus-Senftenberg_.
+It is the implementation of a Bachelor thesis (see [References](./References)) at _BTU Cottbus-Senftenberg_.
 
 ## Target of the Project
 The idea of this project was to **add graphical support to textual domain specific languages** (DSLs).
